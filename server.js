@@ -94,5 +94,8 @@ app.post("/api/contact", (req, res) => {
   res.json({ success: true, message: "Message received!" });
 });
 
+app.get("/", (req, res) => {
+  res.send("DailyBite Buzz API is running");
+});
 
 app.listen(PORT, () => console.log(`Server running on http://localhost:${PORT}`));
