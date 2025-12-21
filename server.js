@@ -21,29 +21,29 @@ const productGroups = [
 
 
 const services = [
-  { id: 1, name: "Mocha Coffee", price: "R80 - R180", img: "/img/hot-mocha-coffee.jpg" },
-  { id: 2, name: "Cappuccino", price: "R100 - R180", img: "/img/cup-cappuccino-cake-table.jpg" },
-  { id: 3, name: "Latte", price: "R100 - R180", img: "/img/front-view-cup-cappuccino-with-sugar.jpg" },
+  { id: 1, name: "Mocha Coffee", price: "R80 - R180", img: "hot-mocha-coffee.jpg" },
+  { id: 2, name: "Cappuccino", price: "R100 - R180", img: "cup-cappuccino-cake-table.jpg" },
+  { id: 3, name: "Latte", price: "R100 - R180", img: "front-view-cup-cappuccino-with-sugar.jpg" },
 
-  { id: 4, name: "Iced Coffee", price: "R80 - R180", img: "/img/coffee-drink-with-whipped-cream.jpg" },
-  { id: 5, name: "Matcha Smoothie", price: "R100 - R180", img: "/img/green-tea-milkshake-with-whipped-cream.jpg" },
-  { id: 6, name: "Coffee Milkshake", price: "R120 - R200", img: "/img/chocolate-smoothie.jpg" },
+  { id: 4, name: "Iced Coffee", price: "R80 - R180", img: "coffee-drink-with-whipped-cream.jpg" },
+  { id: 5, name: "Matcha Smoothie", price: "R100 - R180", img: "green-tea-milkshake-with-whipped-cream.jpg" },
+  { id: 6, name: "Coffee Milkshake", price: "R120 - R200", img: "chocolate-smoothie.jpg" },
 
-  { id: 7, name: "Plain Croissant", price: "R40", img: "/img/french-croissants-cardboard-box-cloth.jpg" },
-  { id: 8, name: "Chocolate covered Croissant", price: "R85.99", img: "/img/side-view-baked-croissant-with-chocolate-wooden-board.jpg" },
-  { id: 9, name: "Custom filled Croissant", price: "R80 - R166.31", img: "/img/freshly-baked-croissants-with-raspberry-jam-raspberry-fruits.jpg" },
+  { id: 7, name: "Plain Croissant", price: "R40", img: "french-croissants-cardboard-box-cloth.jpg" },
+  { id: 8, name: "Chocolate covered Croissant", price: "R85.99", img: "side-view-baked-croissant-with-chocolate-wooden-board.jpg" },
+  { id: 9, name: "Custom filled Croissant", price: "R80 - R166.31", img: "freshly-baked-croissants-with-raspberry-jam-raspberry-fruits.jpg" },
 
-  { id: 10, name: "Avocado Sandwich", price: "R50 - R100", img: "/img/delicious-toast-with-veggie-cream-flat-lay.jpg" },
-  { id: 11, name: "Panini Sandwich", price: "R80 - R180", img: "/img/turkish-iskender-doner-with-mixed-foods-melted-cheese-tablecloth.jpg" },
-  { id: 12, name: "Triple Sandwich", price: "R80 - R150", img: "/img/grilled-sandwich-with-bacon-fried-egg-tomato-lettuce-served-wooden-cutting-board.jpg" },
+  { id: 10, name: "Avocado Sandwich", price: "R50 - R100", img: "delicious-toast-with-veggie-cream-flat-lay.jpg" },
+  { id: 11, name: "Panini Sandwich", price: "R80 - R180", img: "turkish-iskender-doner-with-mixed-foods-melted-cheese-tablecloth.jpg" },
+  { id: 12, name: "Triple Sandwich", price: "R80 - R150", img: "grilled-sandwich-with-bacon-fried-egg-tomato-lettuce-served-wooden-cutting-board.jpg" },
 
-  { id: 13, name: "Carrot Cake", price: "R80", img: "/img/delicious-healthy-dessert-with-carrot.jpg" },
-  { id: 14, name: "Chocolate Muffin", price: "R48.67", img: "/img/chocolate-muffin-with-chocolate-sauce-side-view.jpg" },
-  { id: 15, name: "Chocolate Cake", price: "R86", img: "/img/flat-lay-chocolate-cake-slices-plates-with-blueberries.jpg" },
+  { id: 13, name: "Carrot Cake", price: "R80", img: "delicious-healthy-dessert-with-carrot.jpg" },
+  { id: 14, name: "Chocolate Muffin", price: "R48.67", img: "chocolate-muffin-with-chocolate-sauce-side-view.jpg" },
+  { id: 15, name: "Chocolate Cake", price: "R86", img: "flat-lay-chocolate-cake-slices-plates-with-blueberries.jpg" },
 
-  { id: 16, name: "Pancakes", price: "R60 - R186.14", img: "/img/pancakes-with-berries-syrup-rustic-style.jpg" },
-  { id: 17, name: "Oats Bowl", price: "R100 - R210", img: "/img/porridge-breakfast-super-bowl-healthy-lifestyle.jpg" },
-  { id: 18, name: "English Breakfast", price: "R70 - R190", img: "/img/english-breakfast-toast-egg-bacon-vegetables-rustic-style-wooden-table.jpg" },
+  { id: 16, name: "Pancakes", price: "R60 - R186.14", img: "pancakes-with-berries-syrup-rustic-style.jpg" },
+  { id: 17, name: "Oats Bowl", price: "R100 - R210", img: "porridge-breakfast-super-bowl-healthy-lifestyle.jpg" },
+  { id: 18, name: "English Breakfast", price: "R70 - R190", img: "english-breakfast-toast-egg-bacon-vegetables-rustic-style-wooden-table.jpg" },
 ];
 
 const gallery = [
